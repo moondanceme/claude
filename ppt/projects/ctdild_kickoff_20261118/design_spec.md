@@ -7,7 +7,7 @@
 | --- | --- |
 | Project Name | ctdild_kickoff |
 | Canvas Format | ppt169 (1280×720) |
-| Page Count | 17 |
+| Page Count | 18 |
 | Primary Language | zh-Hans-CN |
 | Target Audience | 项目组全体参研人员、呼吸科纤支镜老师 |
 | Communication Intent | 主要讲方案要点（入排、分组、剂量递增、访视、终点、BALF、安全与数据质控、分工）；“为什么做”仅一页，说明替尔泊肽的潜能 |
@@ -290,6 +290,15 @@
 - **Core message**: 规范执行入排、剂量递增、盲态评估与安全上报，是这项先导研究成败的关键
 - **Content**: 行动1 预筛查：检索本中心CTD-ILD患者数据库，评估潜在合格人数 · 行动2 转介机制：与内分泌科、呼吸科建立患者转介 · 行动3 就绪检查：eCRF上线、随机序列就位、全员完成方案与GCP培训、纤支镜与肺功能流程对接
 - **Closing impact**: 一句关键要点 + 三项行动
+
+#### Slide 18 - 结尾页
+
+- **Audience move**: 了解了行动安排 → 感受到项目组诚恳请求支持
+- **Relationships**: none
+- **Composition**: 满版主色背景，居中一句请求支持的大字，下方致谢与项目署名
+- **Title**: 恳请各位老师支持
+- **Core message**: 请各位老师支持本项目
+- **Content**: 恳请各位老师支持！· 谢谢 · 替尔泊肽 CTD-ILD 先导RCT 项目组 · 陆军军医大学第一附属医院 中医与风湿免疫科
 
 ## X. Speaker Notes Requirements
 

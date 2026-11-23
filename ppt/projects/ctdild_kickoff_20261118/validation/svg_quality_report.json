@@ -4,8 +4,8 @@
   "target": "/home/user/claude/ppt/projects/ctdild_kickoff_20261118",
   "source_fingerprint": {
     "algorithm": "sha256",
-    "digest": "1554f23220549e639530c6aead0bbdbadd228304b9a0d0668a40b723585b7a30",
-    "file_count": 17,
+    "digest": "995f3cb4f395d861faedee9ab5a048e534ad86f49118c012f1b48e8307f6d0bb",
+    "file_count": 18,
     "files": [
       {
         "file": "01_封面.svg",
@@ -73,13 +73,17 @@
       },
       {
         "file": "17_启动后第一批行动.svg",
-        "sha256": "8617e76790f94d436b2984667ed484c682caf583a6fc13a2d37c6651fb346052"
+        "sha256": "3891f07f284ce06930c6defcc4e0dd8cb30ea61e2f64074f08f6b72721063275"
+      },
+      {
+        "file": "18_结尾页.svg",
+        "sha256": "1037a491f33b9310ab75870b14c57ba5582d7d44b2c73c8fd7878c9f104dd77f"
       }
     ]
   },
   "summary": {
-    "total": 17,
-    "passed": 14,
+    "total": 18,
+    "passed": 15,
     "warnings": 3,
     "errors": 0
   },
@@ -149,14 +153,14 @@
   },
   "carrier_receipt": {
     "scope": "informational-not-a-quota",
-    "pages": 17,
+    "pages": 18,
     "totals": {
-      "text_elements": 413,
+      "text_elements": 416,
       "image_placements": 0,
       "icons": 19,
-      "svg_geometry_elements": 164,
+      "svg_geometry_elements": 166,
       "preset_shapes": 9,
-      "page_frame_elements": 20,
+      "page_frame_elements": 21,
       "marker_uses": 0,
       "inline_emphasis_runs": 24,
       "gradient_uses": 0,
@@ -183,7 +187,7 @@
       "path": 0,
       "polygon": 0,
       "polyline": 0,
-      "rect": 157
+      "rect": 159
     },
     "preset_names": {
       "chevron": 5,
@@ -1245,7 +1249,65 @@
         "tspan_elements": 7
       },
       "passed": true,
-      "source_sha256": "8617e76790f94d436b2984667ed484c682caf583a6fc13a2d37c6651fb346052"
+      "source_sha256": "3891f07f284ce06930c6defcc4e0dd8cb30ea61e2f64074f08f6b72721063275"
+    },
+    {
+      "file": "18_结尾页.svg",
+      "path": "svg_output/18_结尾页.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 3,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "\"Microsoft YaHei\", Arial, sans-serif"
+        ],
+        "text_elements": 3,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "1037a491f33b9310ab75870b14c57ba5582d7d44b2c73c8fd7878c9f104dd77f"
     }
   ]
 }

@@ -64,6 +64,7 @@
 - P15: dense
 - P16: dense
 - P17: anchor
+- P18: anchor
 
 ## pptx_structure
 - mode: flat

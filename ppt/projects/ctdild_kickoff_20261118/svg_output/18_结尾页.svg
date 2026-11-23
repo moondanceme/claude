@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" data-pptx-page-role="ending">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F4E79"/>
+  <g id="closing-message" data-pptx-bounds="240 250 800 220" text-anchor="middle">
+    <rect x="616" y="268" width="48" height="4" fill="#E0A030"/>
+    <text x="640" y="366" font-size="52" font-weight="bold" fill="#FFFFFF">恳请各位老师支持！</text>
+    <text x="640" y="436" font-size="26" fill="#D5DCE4">谢谢！</text>
+  </g>
+  <g id="closing-credit" data-pptx-bounds="160 612 960 44">
+    <text x="640" y="640" font-size="16" fill="#D5DCE4" text-anchor="middle">替尔泊肽 CTD-ILD 先导RCT 项目组 · 陆军军医大学第一附属医院 中医与风湿免疫科</text>
+  </g>
+</svg>
