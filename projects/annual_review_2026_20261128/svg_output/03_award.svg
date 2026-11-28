@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header" data-pptx-bounds="56 44 1168 96">
+    <rect x="56" y="52" width="8" height="44" fill="#C9962B"/>
+    <text x="80" y="88" font-size="36" font-weight="bold" fill="#1A3A6B">学术荣誉：优秀论文比赛一等奖</text>
+    <text x="80" y="128" font-size="26" fill="#5B6578">2026 年风湿免疫疾病青年医师优秀论文比赛 · 一等奖</text>
+  </g>
+
+  <g id="certificate" data-pptx-bounds="56 152 676 484">
+    <rect x="72" y="168" width="660" height="468" fill="#C9962B" fill-opacity="0.35"/>
+    <rect x="56" y="152" width="660" height="468" fill="#FFFFFF"/>
+    <image href="../images/award_certificate_upright.jpg" x="56" y="152" width="660" height="468" preserveAspectRatio="xMidYMid meet"/>
+    <rect x="56" y="152" width="660" height="468" fill="none" stroke="#D9DEE7" stroke-width="1"/>
+  </g>
+
+  <g id="award-level" data-pptx-bounds="768 152 456 132">
+    <use data-icon="tabler-outline/trophy" x="768" y="164" width="44" height="44" fill="#C9962B" stroke-width="2"/>
+    <text x="828" y="200" font-size="17" fill="#5B6578">奖项等级</text>
+    <text x="768" y="262" font-size="52" font-weight="bold" fill="#1A3A6B">一等奖</text>
+    <rect x="768" y="278" width="456" height="3" fill="#C9962B"/>
+  </g>
+
+  <g id="award-facts" data-pptx-bounds="768 296 456 348">
+    <g id="fact-contest">
+      <text x="768" y="320" font-size="17" font-weight="bold" fill="#5B6578">比赛名称</text>
+      <text x="768" y="350" font-size="22" fill="#1D2430">2026 年风湿免疫疾病青年医师<tspan x="768" dy="32">优秀论文比赛</tspan></text>
+    </g>
+    <g id="fact-meeting">
+      <text x="768" y="424" font-size="17" font-weight="bold" fill="#5B6578">所属会议</text>
+      <text x="768" y="454" font-size="22" fill="#1D2430">重庆市医师协会风湿免疫科<tspan x="768" dy="32">医师分会 2026 年学术年会</tspan></text>
+    </g>
+    <g id="fact-issuer">
+      <text x="768" y="528" font-size="17" font-weight="bold" fill="#5B6578">颁发单位</text>
+      <text x="768" y="558" font-size="22" fill="#1D2430">重庆市医师协会</text>
+    </g>
+    <g id="fact-date">
+      <text x="768" y="600" font-size="17" font-weight="bold" fill="#5B6578">颁发日期</text>
+      <text x="768" y="630" font-size="22" fill="#1D2430">2026 年 8 月 21 日</text>
+    </g>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 684 1168 24">
+    <line x1="56" y1="684" x2="1224" y2="684" stroke="#D9DEE7" stroke-width="1"/>
+    <text x="56" y="702" font-size="13" fill="#5B6578">2026 年度科研工作总结</text>
+    <text x="1224" y="702" font-size="13" fill="#5B6578" text-anchor="end">03</text>
+  </g>
+</svg>

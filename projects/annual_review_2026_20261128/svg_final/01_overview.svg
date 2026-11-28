@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+
+  <g id="header" data-pptx-bounds="56 44 1168 96">
+    <rect x="56" y="52" width="8" height="44" fill="#C9962B" />
+    <text x="80" y="88" font-size="36" font-weight="bold" fill="#1A3A6B">2026 年度科研工作概览</text>
+    <text x="80" y="128" font-size="26" fill="#5B6578">课题、临床试验、院内研究、学术获奖四线并进</text>
+  </g>
+
+  <g id="kpi-band" data-pptx-bounds="56 150 1168 106">
+    <g id="kpi-1">
+      <rect x="56" y="152" width="274" height="100" fill="#F3F5F9" />
+      <rect x="56" y="152" width="274" height="4" fill="#C9962B" />
+      <text x="80" y="214" font-size="52" font-weight="bold" fill="#1A3A6B">1<tspan font-size="22" font-weight="normal" fill="#5B6578"> 项</tspan></text>
+      <text x="80" y="240" font-size="17" fill="#1D2430">省级课题立项</text>
+      
+  <g transform="translate(274, 170) scale(1.5)" fill="none" stroke="#C9962B" stroke-width="2">
+    <path d="M12 15a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+    <path d="M13 17.5v4.5l2 -1.5l2 1.5v-4.5" />
+    <path d="M10 19h-5a2 2 0 0 1 -2 -2v-10c0 -1.1 .9 -2 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -1 1.73" />
+    <path d="M6 9l12 0" />
+    <path d="M6 12l3 0" />
+    <path d="M6 15l2 0" />
+  </g>
+    </g>
+    <g id="kpi-2">
+      <rect x="354" y="152" width="274" height="100" fill="#F3F5F9" />
+      <rect x="354" y="152" width="274" height="4" fill="#C9962B" />
+      <text x="378" y="214" font-size="52" font-weight="bold" fill="#1A3A6B">2<tspan font-size="22" font-weight="normal" fill="#5B6578"> 项</tspan></text>
+      <text x="378" y="240" font-size="17" fill="#1D2430">GCP 临床试验 · Sub-I</text>
+      
+  <g transform="translate(572, 170) scale(1.5)" fill="none" stroke="#C9962B" stroke-width="2">
+    <path d="M9 3l6 0" />
+    <path d="M10 9l4 0" />
+    <path d="M10 3v6l-4 11a.7 .7 0 0 0 .5 1h11a.7 .7 0 0 0 .5 -1l-4 -11v-6" />
+  </g>
+    </g>
+    <g id="kpi-3">
+      <rect x="652" y="152" width="274" height="100" fill="#F3F5F9" />
+      <rect x="652" y="152" width="274" height="4" fill="#C9962B" />
+      <text x="676" y="214" font-size="52" font-weight="bold" fill="#1A3A6B">4<tspan font-size="22" font-weight="normal" fill="#5B6578"> 项</tspan></text>
+      <text x="676" y="240" font-size="17" fill="#1D2430">院内研究项目</text>
+      
+  <g transform="translate(870, 170) scale(1.5)" fill="none" stroke="#C9962B" stroke-width="2">
+    <path d="M3 21l18 0" />
+    <path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16" />
+    <path d="M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4" />
+    <path d="M10 9l4 0" />
+    <path d="M12 7l0 4" />
+  </g>
+    </g>
+    <g id="kpi-4">
+      <rect x="950" y="152" width="274" height="100" fill="#F3F5F9" />
+      <rect x="950" y="152" width="274" height="4" fill="#C9962B" />
+      <text x="974" y="214" font-size="52" font-weight="bold" fill="#1A3A6B">1<tspan font-size="22" font-weight="normal" fill="#5B6578"> 项</tspan></text>
+      <text x="974" y="240" font-size="17" fill="#1D2430">论文比赛一等奖</text>
+      
+  <g transform="translate(1168, 170) scale(1.5)" fill="none" stroke="#C9962B" stroke-width="2">
+    <path d="M6 9a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" />
+    <path d="M12 15l3.4 5.89l1.598 -3.233l3.598 .232l-3.4 -5.889" />
+    <path d="M6.802 12l-3.4 5.89l3.598 -.233l1.598 3.232l3.4 -5.889" />
+  </g>
+    </g>
+  </g>
+
+  <g id="grant-card" data-pptx-bounds="56 284 440 366">
+    <rect x="56" y="284" width="440" height="366" fill="#1A3A6B" />
+    <rect x="80" y="308" width="104" height="32" rx="4" fill="#C9962B" />
+    <text x="132" y="330" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">省级课题</text>
+    
+  <g transform="translate(432, 304) scale(1.66667)" fill="none" stroke="#FFFFFF" stroke-width="2">
+    <path d="M12 15a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+    <path d="M13 17.5v4.5l2 -1.5l2 1.5v-4.5" />
+    <path d="M10 19h-5a2 2 0 0 1 -2 -2v-10c0 -1.1 .9 -2 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -1 1.73" />
+    <path d="M6 9l12 0" />
+    <path d="M6 12l3 0" />
+    <path d="M6 15l2 0" />
+  </g>
+    <text font-weight="bold" font-size="26" fill="#FFFFFF" x="80" y="398">2027年度市卫生健康委</text><text font-weight="bold" font-size="26" fill="#FFFFFF" x="80" y="436">中医药科研项目</text><line x1="80" y1="470" x2="472" y2="470" stroke="#C9962B" stroke-width="2" />
+    <text x="80" y="512" font-size="22" fill="#FFFFFF"><tspan font-size="17" fill="#C9962B">立项层级　</tspan>省级</text>
+    <text x="80" y="552" font-size="22" fill="#FFFFFF"><tspan font-size="17" fill="#C9962B">项目类别　</tspan>中医药科研项目</text>
+    <text x="80" y="592" font-size="22" fill="#FFFFFF"><tspan font-size="17" fill="#C9962B">项目来源　</tspan>市卫生健康委</text>
+    <text x="80" y="632" font-size="22" font-weight="bold" fill="#FFFFFF"><tspan font-size="17" font-weight="normal" fill="#C9962B">当前状态　</tspan>已获立项</text>
+  </g>
+
+  <g id="gcp-header" data-pptx-bounds="520 284 704 40">
+    <text x="520" y="312" font-size="24" font-weight="bold" fill="#1A3A6B">GCP 临床试验<tspan font-size="17" font-weight="normal" fill="#5B6578">　担任 Sub-I · 两项均已启动</tspan></text>
+  </g>
+
+  <g id="gcp-1" data-pptx-bounds="520 330 704 152">
+    <rect x="520" y="330" width="704" height="152" fill="#F3F5F9" />
+    <rect x="520" y="330" width="4" height="152" fill="#4A7BB5" />
+    <text x="648" y="366" font-size="24" font-weight="bold" fill="#1A3A6B">K5501 细胞注射液（KN5501）</text>
+    <text font-size="22" fill="#1D2430" x="648" y="404">治疗中重度难治性系统性红斑狼疮（SLE）</text><text font-size="22" fill="#1D2430" x="648" y="436">安全性、耐受性和初步有效性 I 期临床试验</text><text x="648" y="470" font-size="17" fill="#5B6578">角色 <tspan font-weight="bold" fill="#1A3A6B">Sub-I</tspan>　｜　状态 <tspan font-weight="bold" fill="#4A7BB5">已启动</tspan></text>
+    <g id="p01-badge-phase1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="536 344 92 44" fill="#1A3A6B" stroke="none">
+<path d="M 536 344 L 606 344 L 628 366 L 606 388 L 536 388 Z" />
+</g>
+    <text x="572" y="374" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">I 期</text>
+  </g>
+
+  <g id="gcp-2" data-pptx-bounds="520 498 704 152">
+    <rect x="520" y="498" width="704" height="152" fill="#F3F5F9" />
+    <rect x="520" y="498" width="4" height="152" fill="#4A7BB5" />
+    <text x="648" y="534" font-size="24" font-weight="bold" fill="#1A3A6B">MIL62 注射液（重组人源化单克隆抗体）</text>
+    <text font-size="22" fill="#1D2430" x="648" y="572">治疗系统性红斑狼疮的有效性和安全性</text><text font-size="22" fill="#1D2430" x="648" y="604">多中心、随机、双盲、安慰剂对照 II 期临床研究</text><text x="648" y="638" font-size="17" fill="#5B6578">角色 <tspan font-weight="bold" fill="#1A3A6B">Sub-I</tspan>　｜　状态 <tspan font-weight="bold" fill="#4A7BB5">已启动</tspan></text>
+    <g id="p01-badge-phase2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="536 512 92 44" fill="#1A3A6B" stroke="none">
+<path d="M 536 512 L 606 512 L 628 534 L 606 556 L 536 556 Z" />
+</g>
+    <text x="572" y="542" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">II 期</text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 684 1168 24">
+    <line x1="56" y1="684" x2="1224" y2="684" stroke="#D9DEE7" stroke-width="1" />
+    <text x="56" y="702" font-size="13" fill="#5B6578">2026 年度科研工作总结</text>
+    <text x="1224" y="702" font-size="13" fill="#5B6578" text-anchor="end">01</text>
+  </g>
+</svg>

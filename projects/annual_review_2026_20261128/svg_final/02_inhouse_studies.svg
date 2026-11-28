@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+
+  <g id="header" data-pptx-bounds="56 44 1168 96">
+    <rect x="56" y="52" width="8" height="44" fill="#C9962B" />
+    <text x="80" y="88" font-size="36" font-weight="bold" fill="#1A3A6B">院内研究：牵头 3 项，参与 1 项</text>
+    <text x="80" y="128" font-size="26" fill="#5B6578">覆盖痛风、CTD-ILD、AI 智能体与 ASS-ILD，均在稳步推进</text>
+  </g>
+
+  <g id="column-label" data-pptx-bounds="56 146 680 48">
+    <text x="56" y="178" font-size="24" font-weight="bold" fill="#1A3A6B">研究项目<tspan font-size="17" font-weight="normal" fill="#5B6578">　简称 / 全称</tspan></text>
+    <text x="736" y="178" font-size="17" fill="#5B6578" text-anchor="end">阶段 →</text>
+  </g>
+
+  <g id="stage-strip" data-pptx-bounds="758 146 466 48">
+    <g id="p02-stage-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="758 148 130 44" fill="#1A3A6B" stroke="none">
+<path d="M 758 148 L 866 148 L 888 170 L 866 192 L 758 192 Z" />
+</g>
+    <g id="p02-stage-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="870 148 130 44" fill="#1A3A6B" stroke="none">
+<path d="M 870 148 L 978 148 L 1000 170 L 978 192 L 870 192 L 892 170 Z" />
+</g>
+    <g id="p02-stage-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="982 148 130 44" fill="#1A3A6B" stroke="none">
+<path d="M 982 148 L 1090 148 L 1112 170 L 1090 192 L 982 192 L 1004 170 Z" />
+</g>
+    <g id="p02-stage-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="1094 148 130 44" fill="#1A3A6B" stroke="none">
+<path d="M 1094 148 L 1202 148 L 1224 170 L 1202 192 L 1094 192 L 1116 170 Z" />
+</g>
+    <g id="stage-labels" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+      <text x="812" y="176">方案设计</text>
+      <text x="935" y="176">立项审查</text>
+      <text x="1047" y="176">启动准备</text>
+      <text x="1159" y="176">入组分析</text>
+    </g>
+  </g>
+
+  <g id="group-lead" data-pptx-bounds="56 204 36 308">
+    <rect x="56" y="204" width="36" height="308" fill="#1A3A6B" />
+    <text text-anchor="middle" font-weight="bold" font-size="17" fill="#FFFFFF" x="74" y="324">牵</text><text text-anchor="middle" font-weight="bold" font-size="17" fill="#FFFFFF" x="74" y="348">头</text><text text-anchor="middle" font-weight="bold" font-size="17" fill="#FFFFFF" x="74" y="372">负</text><text text-anchor="middle" font-weight="bold" font-size="17" fill="#FFFFFF" x="74" y="396">责</text></g>
+  <g id="group-join" data-pptx-bounds="56 526 36 128">
+    <rect x="56" y="526" width="36" height="128" fill="#4A7BB5" />
+    <text text-anchor="middle" font-weight="bold" font-size="17" fill="#FFFFFF" x="74" y="562">参</text><text text-anchor="middle" font-weight="bold" font-size="17" fill="#FFFFFF" x="74" y="586">与</text><text text-anchor="middle" font-weight="bold" font-size="17" fill="#FFFFFF" x="74" y="610">设</text><text text-anchor="middle" font-weight="bold" font-size="17" fill="#FFFFFF" x="74" y="634">计</text></g>
+
+  <g id="study-gout" data-pptx-bounds="100 204 1124 84">
+    <rect x="100" y="204" width="1124" height="84" fill="#F3F5F9" />
+    
+  <g transform="translate(116, 218) scale(1.25)" fill="none" stroke="#1A3A6B" stroke-width="2">
+    <path d="M4 6a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+    <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+    <path d="M4 12v6a8 3 0 0 0 16 0v-6" />
+  </g>
+    <text x="160" y="242" font-size="22" font-weight="bold" fill="#1A3A6B">痛风 AI 慢病管理研究</text>
+    <text x="160" y="272" font-size="17" fill="#5B6578">基于人工智能高质量数据集的痛风慢病管理与治疗预后研究</text>
+    <line x1="812" y1="238" x2="1159" y2="238" stroke="#D9DEE7" stroke-width="3" />
+    <line x1="812" y1="238" x2="935" y2="238" stroke="#4A7BB5" stroke-width="3" />
+    <circle cx="812" cy="238" r="7" fill="#4A7BB5" />
+    <circle cx="935" cy="238" r="11" fill="#C9962B" />
+    <circle cx="935" cy="238" r="4" fill="#FFFFFF" />
+    <circle cx="1047" cy="238" r="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="2" />
+    <circle cx="1159" cy="238" r="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="2" />
+    <text x="776" y="272" font-size="17" font-weight="bold" fill="#1D2430">科学性审查阶段</text>
+  </g>
+
+  <g id="study-tirzepatide" data-pptx-bounds="100 296 1124 104">
+    <rect x="100" y="296" width="1124" height="104" fill="#F3F5F9" />
+    
+  <g transform="translate(116, 310) scale(1.25)" fill="none" stroke="#1A3A6B" stroke-width="2">
+    <path d="M6.081 20c1.612 0 2.919 -1.335 2.919 -2.98v-9.763c0 -.694 -.552 -1.257 -1.232 -1.257c-.205 0 -.405 .052 -.584 .15l-.13 .083c-1.46 1.059 -2.432 2.647 -3.404 5.824c-.42 1.37 -.636 2.962 -.648 4.775c-.012 1.675 1.261 3.054 2.877 3.161l.203 .007" />
+    <path d="M17.92 20c-1.613 0 -2.92 -1.335 -2.92 -2.98v-9.763c0 -.694 .552 -1.257 1.233 -1.257c.204 0 .405 .052 .584 .15l.13 .083c1.46 1.059 2.432 2.647 3.405 5.824c.42 1.37 .636 2.962 .648 4.775c.012 1.675 -1.261 3.054 -2.878 3.161l-.202 .007" />
+    <path d="M9 12a3 3 0 0 0 3 -3a3 3 0 0 0 3 3" />
+    <path d="M12 4v5" />
+  </g>
+    <text x="160" y="334" font-size="22" font-weight="bold" fill="#1A3A6B">替尔泊肽治疗 CTD-ILD 探索性 RCT</text>
+    <text font-size="17" fill="#5B6578" x="160" y="362">替尔泊肽联合标准疗法治疗合并肥胖/超重或2型糖尿病的</text><text font-size="17" fill="#5B6578" x="160" y="386">结缔组织病相关间质性肺病（CTD-ILD）的探索性随机对照临床试验</text><line x1="812" y1="336" x2="1159" y2="336" stroke="#D9DEE7" stroke-width="3" />
+    <line x1="812" y1="336" x2="1047" y2="336" stroke="#4A7BB5" stroke-width="3" />
+    <circle cx="812" cy="336" r="7" fill="#4A7BB5" />
+    <circle cx="935" cy="336" r="7" fill="#4A7BB5" />
+    <circle cx="1047" cy="336" r="11" fill="#C9962B" />
+    <circle cx="1047" cy="336" r="4" fill="#FFFFFF" />
+    <circle cx="1159" cy="336" r="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="2" />
+    <text font-weight="bold" font-size="17" fill="#1D2430" x="776" y="370">已启动 · 完善 EDC 与流程初跑</text><text font-weight="normal" font-size="17" fill="#5B6578" x="776" y="394">等待患者入组</text></g>
+
+  <g id="study-ragent" data-pptx-bounds="100 408 1124 104">
+    <rect x="100" y="408" width="1124" height="104" fill="#F3F5F9" />
+    
+  <g transform="translate(116, 422) scale(1.25)" fill="none" stroke="#1A3A6B" stroke-width="2">
+    <path d="M6 6a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2l0 -4" />
+    <path d="M12 2v2" />
+    <path d="M9 12v9" />
+    <path d="M15 12v9" />
+    <path d="M5 16l4 -2" />
+    <path d="M15 14l4 2" />
+    <path d="M9 18h6" />
+    <path d="M10 8v.01" />
+    <path d="M14 8v.01" />
+  </g>
+    <text x="160" y="446" font-size="22" font-weight="bold" fill="#1A3A6B">RAGENT 多模态智能体研究</text>
+    <text font-size="17" fill="#5B6578" x="160" y="474">RAGENT：用于风湿免疫疾病自主证据合成与决策管理的</text><text font-size="17" fill="#5B6578" x="160" y="498">统一多模态智能体架构研究</text><line x1="812" y1="448" x2="1159" y2="448" stroke="#4A7BB5" stroke-width="3" />
+    <circle cx="812" cy="448" r="7" fill="#4A7BB5" />
+    <circle cx="935" cy="448" r="7" fill="#4A7BB5" />
+    <circle cx="1047" cy="448" r="7" fill="#4A7BB5" />
+    <circle cx="1159" cy="448" r="11" fill="#C9962B" />
+    <circle cx="1159" cy="448" r="4" fill="#FFFFFF" />
+    <text font-weight="bold" font-size="17" fill="#1D2430" x="776" y="482">伦理审查已通过 · 已获初步数据</text><text font-weight="normal" font-size="17" fill="#5B6578" x="776" y="506">数据分析进行中</text></g>
+
+  <g id="study-ass-ild" data-pptx-bounds="100 526 1124 128">
+    <rect x="100" y="526" width="1124" height="128" fill="#F3F5F9" />
+    
+  <g transform="translate(116, 540) scale(1.25)" fill="none" stroke="#1A3A6B" stroke-width="2">
+    <path d="M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+    <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+    <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" />
+  </g>
+    <text x="160" y="564" font-size="22" font-weight="bold" fill="#1A3A6B">MMF 与 CYC 治疗 ASS-ILD 多中心 RCT</text>
+    <text font-size="17" fill="#5B6578" x="160" y="592">吗替麦考酚酯与环磷酰胺治疗抗合成酶综合征相关间质性肺病的</text><text font-size="17" fill="#5B6578" x="160" y="616">有效性和安全性比较：一项多中心、开放标签、随机、平行对照</text><text font-size="17" fill="#5B6578" x="160" y="640">非劣效性临床试验</text><line x1="812" y1="574" x2="1159" y2="574" stroke="#D9DEE7" stroke-width="3" />
+    <circle cx="812" cy="574" r="11" fill="#C9962B" />
+    <circle cx="812" cy="574" r="4" fill="#FFFFFF" />
+    <circle cx="935" cy="574" r="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="2" />
+    <circle cx="1047" cy="574" r="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="2" />
+    <circle cx="1159" cy="574" r="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="2" />
+    <text font-weight="bold" font-size="17" fill="#1D2430" x="776" y="608">参与方案设计</text><text font-weight="normal" font-size="17" fill="#5B6578" x="776" y="632">方案完善阶段</text></g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 684 1168 24">
+    <line x1="56" y1="684" x2="1224" y2="684" stroke="#D9DEE7" stroke-width="1" />
+    <text x="56" y="702" font-size="13" fill="#5B6578">2026 年度科研工作总结　｜　注：阶段划分为本页汇报整理口径；金色节点为当前所处阶段</text>
+    <text x="1224" y="702" font-size="13" fill="#5B6578" text-anchor="end">02</text>
+  </g>
+</svg>
