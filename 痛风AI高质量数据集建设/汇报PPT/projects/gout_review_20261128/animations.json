@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "none",
+      "duration": 0.0
+    }
+  },
+  "slides": {
+    "slide_19": {
+      "groups": {
+        "shape-16": {
+          "effect": "entrance_box",
+          "duration": 0.5,
+          "delay": 0.0,
+          "order": 1,
+          "trigger": "after-previous"
+        }
+      }
+    }
+  }
+}

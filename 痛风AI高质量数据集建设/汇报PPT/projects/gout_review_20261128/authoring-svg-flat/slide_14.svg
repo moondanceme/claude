@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;Times New Roman&quot;, &quot;仿宋_GB2312&quot;, &quot;宋体&quot;, sans-serif"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="master-shape-8" data-pptx-object="picture" data-pptx-frame="-9.6 -0.07 1289.53 720.07" data-pptx-source-ref="master:8">
+<image data-pptx-object="picture" data-pptx-frame="-9.6 -0.07 1289.53 720.07" href="../images/image2.png" x="-9.6" y="-0.07" width="1289.53" height="720.07" preserveAspectRatio="none" opacity="0.46" />
+</g>
+<g id="layout-shape-3" data-pptx-object="picture" data-pptx-frame="1168.38 0 111.62 110.16" data-pptx-source-ref="layout:3">
+<image data-pptx-object="picture" data-pptx-frame="1168.38 0 111.62 110.16" href="../images/image1.png" x="1168.38" y="0" width="111.62" height="110.16" preserveAspectRatio="none" />
+</g>
+<g id="layout-shape-4" data-pptx-object="connector" data-pptx-frame="54.78 92.61 1079.72 0" data-pptx-prst="line" data-pptx-source-ref="layout:4" data-pptx-semantic-object="shape">
+<path d="M 54.78 92.61 L 1134.49 92.61" stroke-width="2" stroke-linecap="butt" stroke="#84A9AC" stroke-linejoin="miter" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-10" data-pptx-object="shape" data-pptx-frame="52.76 22.74 308.29 61.39" data-pptx-prst="rect" data-pptx-source-ref="slide:10" data-pptx-semantic-object="shape">
+<path d="M 52.76 22.74 L 361.04 22.74 L 361.04 84.13 L 52.76 84.13 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="206.9" y="68.87412073" text-anchor="middle" xml:space="preserve" font-family="&quot;方正小标宋简体&quot;, sans-serif" font-size="42.67" fill="#385723" font-weight="bold" letter-spacing="4" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">统计分析方法</tspan></text>
+</g>
+<g id="shape-5" data-pptx-object="shape" data-pptx-frame="988.83 677.5 283.5 33.33" data-pptx-prst="rect" data-pptx-source-ref="slide:5" data-pptx-semantic-object="shape">
+<path d="M 988.83 677.5 L 1272.33 677.5 L 1272.33 710.83 L 988.83 710.83 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="1262.73" y="700.56671916" text-anchor="end" xml:space="preserve" font-family="Arial, &quot;微软雅黑&quot;, &quot;Gotham Bold&quot;, sans-serif" font-size="16" fill="#898989" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">14</tspan></text>
+</g>
+<g id="shape-4" data-pptx-object="shape" data-pptx-frame="108.58 144 1083.07 508.17" data-pptx-prst="rect" data-pptx-source-ref="slide:4">
+
+<path d="M 108.58 144 L 1191.65 144 L 1191.65 652.17 L 108.58 652.17 Z" fill="none" stroke-width="2" stroke="#0070C0" stroke-linejoin="round" />
+
+
+<text x="137.05" y="229.42031496" text-anchor="start" xml:space="preserve" font-size="32" fill="#0070C0" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Ø </tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">统计分析数据集的选择</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">：统计分析</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">数据集的定义，如意向性治疗分析（</tspan><tspan x="137.05" dy="46.66666667" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">ITT</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">）、符合方案分析（</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">PP</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">）、安全性数据集（</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">SS</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">）。</tspan></text>
+<text x="137.05" y="338.75364829" text-anchor="start" xml:space="preserve" font-size="32" fill="#0070C0" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Ø </tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">初步</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">分析：病例分布、基线值均衡性比较等。</tspan></text>
+<text x="137.05" y="401.42031496" text-anchor="start" xml:space="preserve" font-size="32" fill="#0070C0" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Ø </tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">有效性</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">分析</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">：主要</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">终点指标和次要终点指标的分析方法。</tspan></text>
+<text x="137.05" y="464.08698163" text-anchor="start" xml:space="preserve" font-size="32" fill="#0070C0" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Ø </tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">安全性</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">分析：若涉及，说明安全性分析的方法。</tspan></text>
+<text x="137.05" y="526.75364829" text-anchor="start" xml:space="preserve" font-size="32" fill="#0070C0" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Ø </tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">期</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">中分析：如涉及期中分析</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">，说明期</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">中分析计划和方案。</tspan></text>
+<text x="137.05" y="589.42031496" text-anchor="start" xml:space="preserve" font-size="32" fill="#0070C0" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Ø </tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">数据</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">监查委员会</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">：是否</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">设立及设立目的。</tspan></text>
+</g></svg>

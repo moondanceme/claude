@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "ppt_to_md.py",
+  "conversion_type": "pptx",
+  "source": {
+    "path": "/home/user/claude/痛风AI高质量数据集建设/汇报PPT/projects/gout_review_20261128/sources/source.pptx",
+    "name": "source.pptx",
+    "suffix": ".pptx",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 508146
+  },
+  "outputs": {
+    "markdown": "source_readback.md",
+    "asset_dir": "source_readback_files",
+    "image_manifest": "source_readback_files/image_manifest.json",
+    "image_count": 2
+  },
+  "markdown": {
+    "line_count": 197,
+    "char_count": 2574,
+    "heading_count": 32,
+    "table_count": 1,
+    "image_ref_count": 2,
+    "link_count": 0
+  },
+  "warnings": []
+}

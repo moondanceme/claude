@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;方正小标宋简体&quot;, sans-serif"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="master-shape-8" data-pptx-object="picture" data-pptx-frame="-9.6 -0.07 1289.53 720.07" data-pptx-source-ref="master:8">
+<image data-pptx-object="picture" data-pptx-frame="-9.6 -0.07 1289.53 720.07" href="../images/image2.png" x="-9.6" y="-0.07" width="1289.53" height="720.07" preserveAspectRatio="none" opacity="0.46" />
+</g>
+<g id="layout-shape-3" data-pptx-object="picture" data-pptx-frame="1168.38 0 111.62 110.16" data-pptx-source-ref="layout:3">
+<image data-pptx-object="picture" data-pptx-frame="1168.38 0 111.62 110.16" href="../images/image1.png" x="1168.38" y="0" width="111.62" height="110.16" preserveAspectRatio="none" />
+</g>
+<g id="layout-shape-4" data-pptx-object="connector" data-pptx-frame="54.78 92.61 1079.72 0" data-pptx-prst="line" data-pptx-source-ref="layout:4" data-pptx-semantic-object="shape">
+<path d="M 54.78 92.61 L 1134.49 92.61" stroke-width="2" stroke-linecap="butt" stroke="#84A9AC" stroke-linejoin="miter" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-10" data-pptx-object="shape" data-pptx-frame="52.73 22.73 734.2 61.27" data-pptx-prst="rect" data-pptx-source-ref="slide:10" data-pptx-semantic-object="shape">
+<path d="M 52.73 22.73 L 786.93 22.73 L 786.93 84 L 52.73 84 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="419.83" y="68.86666667" text-anchor="middle" xml:space="preserve" font-size="42.67" fill="#385723" font-weight="bold" letter-spacing="4" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">数据收集与管理</tspan><tspan fill-opacity="1" font-style="normal" text-decoration="none">（仅展示，不汇报）</tspan></text>
+</g>
+<g id="shape-5" data-pptx-object="shape" data-pptx-frame="988.83 677.5 283.5 33.33" data-pptx-prst="rect" data-pptx-source-ref="slide:5" data-pptx-semantic-object="shape">
+<path d="M 988.83 677.5 L 1272.33 677.5 L 1272.33 710.83 L 988.83 710.83 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="1262.73" y="700.56671916" text-anchor="end" xml:space="preserve" font-family="Arial, &quot;微软雅黑&quot;, &quot;Gotham Bold&quot;, sans-serif" font-size="16" fill="#898989" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">16</tspan></text>
+</g>
+<g id="shape-4" data-pptx-object="shape" data-pptx-frame="108.58 200.35 1044.46 286.96" data-pptx-prst="rect" data-pptx-source-ref="slide:4" data-pptx-semantic-object="shape">
+<path d="M 108.58 200.35 L 1153.04 200.35 L 1153.04 487.3 L 108.58 487.3 Z" fill="none" stroke-width="2" stroke="#0070C0" stroke-linejoin="round" data-pptx-part="geometry" />
+
+
+<text x="137.05" y="331.82608924" text-anchor="start" xml:space="preserve" font-family="&quot;Times New Roman&quot;, &quot;仿宋_GB2312&quot;, &quot;宋体&quot;, sans-serif" font-size="32" fill="#0070C0" data-pptx-text-baseline="metrics-v1" data-pptx-text-model="lines" data-paragraph-line-height="46.666667"><tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Ø </tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">描述数据采集的方式，如病例报告表</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">/</tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">电子数据记录，详细描述数据采</tspan></tspan><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none" data-paragraph-line-break="1">集、记录、审核、传输的相关要求等。</tspan></text>
+</g></svg>

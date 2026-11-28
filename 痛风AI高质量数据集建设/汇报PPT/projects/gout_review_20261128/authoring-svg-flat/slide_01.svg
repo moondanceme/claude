@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;微软雅黑&quot;, sans-serif"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="master-shape-8" data-pptx-object="picture" data-pptx-frame="-9.6 -0.07 1289.53 720.07" data-pptx-source-ref="master:8">
+<image data-pptx-object="picture" data-pptx-frame="-9.6 -0.07 1289.53 720.07" href="../images/image2.png" x="-9.6" y="-0.07" width="1289.53" height="720.07" preserveAspectRatio="none" opacity="0.46" />
+</g>
+<g id="shape-2" data-pptx-object="shape" data-pptx-frame="-6 146.33 1286 277.5" data-pptx-prst="rect" data-pptx-source-ref="slide:2" data-pptx-semantic-object="shape">
+<path d="M -6 146.33 L 1280 146.33 L 1280 423.83 L -6 423.83 Z" fill="#0070C0" stroke-width="1.33333" stroke-linecap="butt" stroke="#840615" stroke-linejoin="miter" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-7" data-pptx-object="shape" data-pptx-frame="400.47 469.23 534.15 137.34" data-pptx-prst="rect" data-pptx-source-ref="slide:7" data-pptx-semantic-object="shape">
+<path d="M 400.47 469.23 L 934.62 469.23 L 934.62 606.57 L 400.47 606.57 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="410.07" y="524.69301837" text-anchor="start" xml:space="preserve" font-family="&quot;Gotham Bold&quot;, &quot;微软雅黑&quot;, sans-serif" font-size="37.33" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1" data-pptx-text-model="paragraphs" data-paragraph-line-height="55.995"><tspan><tspan fill-opacity="1" font-style="normal" text-decoration="none">科    室</tspan><tspan fill-opacity="1" font-style="normal" text-decoration="none">：</tspan></tspan><tspan font-family="Arial, &quot;微软雅黑&quot;, &quot;Gotham Bold&quot;, sans-serif" data-paragraph-space-before="11.205"><tspan fill-opacity="1" font-style="normal" text-decoration="none">负责人：</tspan></tspan></text>
+</g>
+<g id="shape-8" data-pptx-object="shape" data-pptx-frame="0 214.22 1269.27 118.6" data-pptx-prst="rect" data-pptx-source-ref="slide:8" data-pptx-semantic-object="shape">
+<path d="M 0 214.22 L 1269.27 214.22 L 1269.27 332.82 L 0 332.82 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="634.63" y="309.6824147" text-anchor="middle" xml:space="preserve" font-size="72" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">题目</tspan><tspan fill-opacity="1" font-style="normal" text-decoration="none">XXXXXX</tspan></text>
+</g></svg>
